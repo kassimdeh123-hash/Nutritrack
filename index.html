@@ -18,7 +18,7 @@
     <h2>Que souhaites-tu faire aujourd'hui ?</h2>
 
     <section class="cards">
-      <button onclick="showMessage('Journal alimentaire')">
+      <button onclick="document.getElementById('journal').scrollIntoView({behavior:'smooth'})">
         🍎<br>Mon alimentation
       </button>
 
@@ -35,6 +35,28 @@
       </button>
     </section>
 
+    <section id="journal">
+      <h2>🍎 Mon journal alimentaire</h2>
+      <p>Note les aliments que tu souhaites retrouver dans ton journal.</p>
+
+      <label for="aliment">Nom de l'aliment :</label>
+      <input type="text" id="aliment" placeholder="Exemple : une pomme">
+
+      <label for="moment">Moment :</label>
+      <select id="moment">
+        <option>Petit-déjeuner</option>
+        <option>Déjeuner</option>
+        <option>Goûter</option>
+        <option>Dîner</option>
+        <option>Autre moment</option>
+      </select>
+
+      <button onclick="ajouterAliment()">Ajouter au journal</button>
+
+      <h3>Mon journal</h3>
+      <ul id="listeAliments"></ul>
+    </section>
+
     <p id="message"></p>
   </main>
 
@@ -45,3 +67,4 @@
   <script src="script.js"></script>
 </body>
 </html>
+
