@@ -22,7 +22,7 @@
         🍎<br>Mon alimentation
       </button>
 
-      <button onclick="showMessage('Hydratation')">
+      <button onclick="document.getElementById('hydratation').scrollIntoView({behavior:'smooth'})">
         💧<br>Mon hydratation
       </button>
 
@@ -55,6 +55,16 @@
 
       <h3>Mon journal</h3>
       <ul id="listeAliments"></ul>
+    </section>
+
+    <section id="hydratation">
+      <h2>💧 Mon hydratation</h2>
+      <p>Tu peux noter les verres d'eau que tu bois dans la journée.</p>
+
+      <h3 id="compteurEau">0 verre enregistré 💧</h3>
+
+      <button onclick="ajouterEau()">+ Ajouter un verre</button>
+      <button onclick="retirerEau()">− Retirer un verre</button>
     </section>
 
     <p id="message"></p>
