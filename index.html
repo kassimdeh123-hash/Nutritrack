@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -7,18 +8,40 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>NutriTrack 🌱</h1>
-  <p>Bienvenue sur ton espace nutrition !</p>
-  <button onclick="showMessage('Journal alimentaire')">
-    Journal alimentaire
-  </button>
-  <button onclick="showMessage('Hydratation')">
-    Hydratation
-  </button>
-  <button onclick="showMessage('Recherche')">
-    Recherche
-  </button>
-  <p id="message"></p>
+
+  <header>
+    <h1>🌱 NutriTrack</h1>
+    <p>Bienvenue dans ton espace bien-être !</p>
+  </header>
+
+  <main>
+    <h2>Que souhaites-tu faire aujourd'hui ?</h2>
+
+    <section class="cards">
+      <button onclick="showMessage('Journal alimentaire')">
+        🍎<br>Mon alimentation
+      </button>
+
+      <button onclick="showMessage('Hydratation')">
+        💧<br>Mon hydratation
+      </button>
+
+      <button onclick="showMessage('Recherche')">
+        🔎<br>Rechercher un aliment
+      </button>
+
+      <button onclick="showMessage('Mon bilan')">
+        📊<br>Mon bilan
+      </button>
+    </section>
+
+    <p id="message"></p>
+  </main>
+
+  <footer>
+    <p>NutriTrack · Apprendre à prendre soin de soi 🌿</p>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
