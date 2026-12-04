@@ -1,14 +1,17 @@
 
-
 function showMessage(section) {
-  document.getElementById("message").textContent =
-    "Bienvenue dans : " + section + " 🌿";
+  const message = document.getElementById("message");
+  if (message) {
+    message.textContent = "Bienvenue dans : " + section + " 🌿";
+  }
 }
 
 function ajouterAliment() {
   const champ = document.getElementById("aliment");
   const moment = document.getElementById("moment");
   const liste = document.getElementById("listeAliments");
+
+  if (!champ || !moment || !liste) return;
 
   const nom = champ.value.trim();
 
@@ -22,16 +25,24 @@ function ajouterAliment() {
   liste.appendChild(element);
 
   champ.value = "";
-  champ.focus();
 }
 
 let nombreVerres = 0;
 
+function afficherCompteurEau() {
+  const compteur = document.getElementById("compteurEau");
+
+  if (compteur) {
+    compteur.textContent =
+      nombreVerres + (nombreVerres > 1
+        ? " verres enregistrés 💧"
+        : " verre enregistré 💧");
+  }
+}
+
 function ajouterEau() {
   nombreVerres++;
-
-  document.getElementById("compteurEau").textContent =
-    nombreVerres + (nombreVerres > 1 ? " verres enregistrés 💧" : " verre enregistré 💧");
+  afficherCompteurEau();
 }
 
 function retirerEau() {
@@ -39,6 +50,6 @@ function retirerEau() {
     nombreVerres--;
   }
 
-  document.getElementById("compteurEau").textContent =
-    nombreVerres + (nombreVerres > 1 ? " verres enregistrés 💧" : " verre enregistré 💧");
+  afficherCompteurEau();
 }
+
