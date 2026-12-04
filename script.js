@@ -41,6 +41,7 @@ function afficherCompteurEau() {
 }
 
 function ajouterEau() {
+  alert("Le bouton hydratation fonctionne !");
   nombreVerres++;
   afficherCompteurEau();
 }
