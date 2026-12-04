@@ -1,0 +1,14 @@
+
+function showMessage(section) {
+  const message = document.getElementById("message");
+
+  const contents = {
+    "Journal alimentaire": "🍎 Ici, tu pourras noter tes repas et découvrir les aliments.",
+    "Recherche d’aliments": "🔎 La recherche d’aliments sera bientôt disponible.",
+    "Mes favoris": "⭐ Tes aliments préférés seront regroupés ici.",
+    "Hydratation": "💧 Tu pourras suivre les verres d’eau que tu bois."
+  };
+
+  message.textContent =
+    contents[section] || "Bienvenue sur NutriTrack !";
+}
